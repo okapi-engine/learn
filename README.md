@@ -20,7 +20,7 @@ check.py                        checks the lessons before a publish
 1. Raise `version` in learn.json (any new text, e.g. the date). An unchanged version makes Hubs
    take only files they do not have yet; a new one makes them take all of them again.
 2. `python check.py`.
-3. Push to `main`. (How the server picks it up: see "The server" below.)
+3. Push to `main`.
 
 ## Trying a change before publishing
 
@@ -34,8 +34,10 @@ okapi.exe
 
 ## The server
 
-Not decided yet: the lessons need a public URL (the editor's default is in `learn::DEFAULT_URL`;
-`OKAPI_LEARN_URL` overrides it at build time or run time).
+GitHub Pages serves this public repository's `main` branch as it is at
+https://okapi-engine.github.io/learn/ (the editor's `learn::DEFAULT_URL`; `OKAPI_LEARN_URL`
+overrides it at build time or run time). A push to `main` is live within a minute or two, and
+Hubs take it the next time their Learn tab opens.
 
 ## learn.json
 

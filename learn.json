@@ -1,0 +1,81 @@
+{
+  "version": "2026-12-13",
+  "modules": [
+    {
+      "title": "Your first scene",
+      "summary": "Make a project, find your way around the editor and build a small lit scene.",
+      "lessons": [
+        { "title": "Create a project", "file": "01-first-scene/01-create-project.md", "minutes": 4 },
+        { "title": "The editor at a glance", "file": "01-first-scene/02-editor-tour.md", "minutes": 5 },
+        { "title": "Move around the scene", "file": "01-first-scene/03-move-around.md", "minutes": 6 },
+        { "title": "Add objects and models", "file": "01-first-scene/04-objects-and-models.md", "minutes": 8 },
+        { "title": "Light the scene", "file": "01-first-scene/05-lights.md", "minutes": 6 },
+        { "title": "Sky and scene settings", "file": "01-first-scene/06-sky-and-settings.md", "minutes": 6 },
+        { "title": "Save, scenes and Play", "file": "01-first-scene/07-save-and-play.md", "minutes": 5 }
+      ]
+    },
+    {
+      "title": "Materials and looks",
+      "summary": "Colour, shine and texture on your models, then fog, bloom and a look for the whole scene.",
+      "lessons": [
+        { "title": "Make a material" },
+        { "title": "Textures" },
+        { "title": "Materials on models" },
+        { "title": "Your first shader graph" },
+        { "title": "Fog, bloom and looks" }
+      ]
+    },
+    {
+      "title": "Physics",
+      "summary": "Things that fall, bounce, collide and set off triggers.",
+      "lessons": [
+        { "title": "Rigid bodies and gravity" },
+        { "title": "Colliders" },
+        { "title": "Triggers" },
+        { "title": "Forces and impulses" }
+      ]
+    },
+    {
+      "title": "Game logic",
+      "summary": "Make things happen: logic graphs, input, variables, Luau scripts and prefabs.",
+      "lessons": [
+        { "title": "Your first logic graph" },
+        { "title": "Keys, touches and input actions" },
+        { "title": "Variables and events" },
+        { "title": "Luau scripts" },
+        { "title": "Prefabs and spawning" }
+      ]
+    },
+    {
+      "title": "Screen UI",
+      "summary": "Text, buttons and bars on the screen, and a score that counts.",
+      "lessons": [
+        { "title": "A canvas and text" },
+        { "title": "Buttons" },
+        { "title": "A score and a timer" }
+      ]
+    },
+    {
+      "title": "Play, test and build",
+      "summary": "Test your game in the editor and on a phone, then build it for Windows and Android.",
+      "lessons": [
+        { "title": "Play mode and the Game view" },
+        { "title": "Build for Windows" },
+        { "title": "Build for Android" }
+      ]
+    },
+    {
+      "title": "Project: Tiny Racer",
+      "summary": "Put it all together: a small racing game with a track, a car, laps and a finish line.",
+      "lessons": [
+        { "title": "Plan the game" },
+        { "title": "Build the track" },
+        { "title": "A car that drives" },
+        { "title": "The chase camera" },
+        { "title": "Checkpoints and laps" },
+        { "title": "The race UI" },
+        { "title": "Polish and build" }
+      ]
+    }
+  ]
+}

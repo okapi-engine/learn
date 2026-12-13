@@ -10,7 +10,7 @@ Everything in a scene is an **object**: a model, a light, a camera, a piece of t
 
 ![The Create menu with Primitive open: Cube, Plane and Okapi](images/create-primitive.jpg)
 
-The okapi stands in the middle of the plane, and it is selected. The Hierarchy shows the new object with its model file (`okapi.glb`) on the right. Its first name is not a useful one, so give it a better one now.
+The okapi stands in the middle of the plane, and it is selected. The Hierarchy shows the new object with its model file (`okapi-forest.glb`) on the right. Its first name is not a useful one, so give it a better one now.
 
 ## Rename it
 
